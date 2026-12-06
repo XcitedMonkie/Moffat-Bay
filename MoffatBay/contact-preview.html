@@ -8,36 +8,52 @@ This is a temporary holder for a final email that would go out
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Message Preview | Moffat Bay Lodge</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/about.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=original">
+    <link rel="stylesheet" href="css/booking-shared.css">
+    <link rel="stylesheet" href="css/about.css?v=9">
+    <script defer src="js/nav-session.js?v=3"></script>
 </head>
-
-<body>
-
-    <main class="about-main">
-
-        <section class="contact-simple">
-            <div class="content-container">
-
-                <span class="section-eyebrow">
-                    Contact Us
-                </span>
-
-                <h1>Email Preview</h1>
-
-                <div class="section-divider"></div>
-
-                <p>
-                    This is a test preview of the email.
-                    No email has actually been sent.
-                </p>
-
-                <div class="email-preview">
+<body class="about-page">
+    <div class="site-shell">
+        <header class="site-header">
+            <div class="header-container">
+                <a href="index.html" class="site-logo" aria-label="Moffat Bay Lodge home">
+                    <span class="logo-main">MOFFAT BAY</span>
+                    <span class="logo-sub">LODGE</span>
+                </a>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="index.html#adventures">Attractions</a>
+                    <a href="login.html" id="loginLink">Login</a>
+                </nav>
+                <a href="reservation-test/reservation.html" class="btn btn-primary header-book-link">Book Your Stay &rarr;</a>
+            </div>
+        </header>
+        <main class="about-main">
+            <section class="booking-hero" aria-labelledby="previewTitle">
+                <div class="booking-hero-content content-container">
+                    <span class="section-eyebrow">Contact Us</span>
+                    <h1 id="previewTitle">Email Preview</h1>
+                    <p>Review your contact message below.</p>
+                </div>
+                <div class="booking-hero-tear torn-edge" aria-hidden="true"></div>
+            </section>
+            <section class="contact-simple preview-section">
+                <div class="content-container">
+                    <p class="preview-notice">This is a test preview of the email. No email has actually been sent.</p>
+                    <div class="email-preview">
 
                     <p>
                         <strong>To:</strong>
@@ -57,7 +73,7 @@ This is a temporary holder for a final email that would go out
                     </p>
 
                     <p>
-                        <strong>Date/Time</strong>
+                        <strong>Date/Time:</strong>
                         <span id="currentDateTime"></span>
                     </p>
 
@@ -71,18 +87,47 @@ This is a temporary holder for a final email that would go out
                     <p id="previewMessage"></p>
 
                 </div>
-
-                <a href="about.html"
-                   class="btn btn-primary">
-                    Back to Contact Us
-                </a>
-
+                    <a href="about.html#contact" class="btn btn-primary">&larr; Back to Contact Us</a>
+                </div>
+            </section>
+        </main>
+        <div class="torn-edge journal-footer-tear" aria-hidden="true"></div>
+        <footer class="site-footer">
+        <div class="content-container footer-container">
+            <div class="footer-brand">
+                <h2>Moffat Bay Lodge</h2>
+                <p>
+                    Your peaceful escape on Joviedsa Island,
+                    Washington.
+                </p>
             </div>
-        </section>
 
-    </main>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#accommodations">Accommodations</a></li>
+                    <li><a href="index.html#adventures">Island Adventures</a></li>
+                    <li><a href="reservation-test/my-reservations.html">My Reservations</a></li>
+                    <li><a href="reservation-test/lookup.html">Find a Reservation</a></li>
+                </ul>
+            </nav>
 
-    <script src="js/contact-preview.js"></script>
- 
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <p>Joviedsa Island, Washington</p>
+                <p>
+                    <a href="about.html#contact">Contact Us &rarr;</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Moffat Bay Lodge. All rights reserved.</p>
+        </div>
+    </footer>
+    </div>
+    <script defer src="js/contact-preview.js"></script>
 </body>
 </html>
