@@ -17,6 +17,7 @@ public final class LodgeServer {
         server.createContext("/api/session", new SessionController());
         server.createContext("/api/reservations", new ReservationController());
         server.createContext("/api/logout", new LogoutController());
+        server.createContext("/api/attractions", new AttractionsController());
         server.createContext("/", e -> serve(e, root));
         server.start();
         System.out.println("Moffat Bay Lodge: http://localhost:7070/");
