@@ -1,120 +1,93 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Moffat Bay Lodge</title>
-
-    <!-- Website fonts copied from the main page-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com"
-          crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
-          rel="stylesheet">
-
-    <!-- css sheet -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/about.css">
-    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=original">
+    <link rel="stylesheet" href="css/booking-shared.css">
+    <link rel="stylesheet" href="css/about.css?v=9">
+    <script defer src="js/nav-session.js?v=3"></script>
 </head>
-
-<body>
-
-    <!-- Website Header -->
-    <header class="site-header">
-        <div class="header-container">
-
-            <a href="index.html" class="site-logo">
-                <span class="logo-main">Moffat Bay</span>
-                <span class="logo-sub">LODGE</span>
-            </a>
-
-            <button id="menuToggle"
-                    class="menu-toggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false"
-                    aria-controls="mainNav">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-
-            <nav id="mainNav" class="main-nav">
-                <a href="index.html">Home</a>
-                <a href="about.html" class="active"
-                   aria-current="page">About Us</a>
-                <a href="attractions.html">Attractions</a>
-                <a href="lookup.html">Reservation Lookup</a>
-                <a href="login.html">Login</a>
-            </nav>
-
-            <a href="reservation-test/reservation.html"
-               class="btn btn-primary">Book Your Stay</a>
-
-        </div>
-    </header>
-
-    <main>
-
-       
-<main class="about-main">
-
-    <!-- About Us Section -->
-    <section class="about-simple">
-        <div class="content-container">
-
-            <span class="section-eyebrow">
-                Welcome to Moffat Bay
-            </span>
-
-            <h1>About Us</h1>
-
-            <div class="section-divider"></div>
-
-            <p>
-                Moffat Bay Lodge is located on Joviedsa Island
+<body class="about-page">
+    <div class="site-shell">
+        <header class="site-header">
+            <div class="header-container">
+                <a href="index.html" class="site-logo" aria-label="Moffat Bay Lodge home">
+                    <span class="logo-main">MOFFAT BAY</span>
+                    <span class="logo-sub">LODGE</span>
+                </a>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active" aria-current="page">About</a>
+                    <a href="index.html#adventures">Attractions</a>
+                    <a href="login.html" id="loginLink">Login</a>
+                </nav>
+                <a href="reservation-test/reservation.html" class="btn btn-primary header-book-link">Book Your Stay &rarr;</a>
+            </div>
+        </header>
+        <main class="about-main">
+            <section class="booking-hero" aria-labelledby="aboutTitle">
+                <div class="booking-hero-content content-container">
+                    <span class="section-eyebrow">Welcome to Moffat Bay</span>
+                    <h1 id="aboutTitle">About Us</h1>
+                    <p>Your island getaway in the beautiful Pacific Northwest.</p>
+                </div>
+                <div class="booking-hero-tear torn-edge" aria-hidden="true"></div>
+            </section>
+            <section class="about-story" aria-labelledby="storyTitle">
+                <div class="content-container story-layout">
+                    <figure class="story-photo story-polaroid">
+                        <span class="story-tape" aria-hidden="true"></span>
+                        <img src="images/lodge-aerial.jpg" alt="Aerial view of Moffat Bay Lodge and the surrounding island" class="story-image">
+                    </figure>
+                    <div class="story-copy">
+                        <span class="section-eyebrow">Our little corner of Washington</span>
+                        <h2 id="storyTitle">A Place to Get Away</h2>
+                        <div class="section-divider"></div>
+                        <p class="text-description">Moffat Bay Lodge is located on Joviedsa Island
                 in Washington State. It's a great place for
                 visitors to get away from their everyday
                 routines, relax, and enjoy the scenery that
-                the Pacific Northwest has to offer.
-            </p>
-
-            <p>
-                Moffat Bay Lodge is part of the Moffat Bay
+                the Pacific Northwest has to offer.</p><p class="text-description">Moffat Bay Lodge is part of the Moffat Bay
                 resort and marina project. The lodge gives
                 visitors a place to stay while they enjoy
                 the island and everything it has to offer.
                 Whether you want to spend time outdoors,
                 explore the area, or just relax for a few
                 days, Moffat Bay Lodge has something for
-                everyone.
-            </p>
+                everyone.</p>
 
-        </div>
-    </section>
-
-    <!-- Contact Us Section -->
-    <section class="contact-simple">
-        <div class="content-container">
-
-            <span class="section-eyebrow">
-                Get in Touch
-            </span>
-
-            <h2>Contact Us</h2>
-
-            <div class="section-divider"></div>
-
-            <p>
-                Have a question about Moffat Bay Lodge or
-                your reservation? Fill out the form below
-                and we'll be happy to help.
-            </p>
-
-            <form id="contactForm">
+                    </div>
+                </div>
+            </section>
+            <div class="torn-edge accommodations-torn-edge journal-forest" aria-hidden="true">
+                <div class="accommodations-forest"></div>
+            </div>
+            <section class="contact-simple contact-band" id="contact" aria-labelledby="contactTitle">
+                <div class="content-container contact-layout">
+                    <div class="contact-intro">
+                        <span class="section-eyebrow">Get in Touch</span>
+                        <h2 id="contactTitle">Contact Us</h2>
+                        <div class="section-divider"></div>
+                        <p>Have a question about Moffat Bay Lodge or your reservation? Fill out the form and we'll be happy to help.</p>
+                        <div class="contact-location">
+                            <img src="images/icons/compass.svg" alt="" width="36" height="36">
+                            <div><h3>Find us on the island</h3><p>Joviedsa Island, Washington<br>San Juan Islands</p></div>
+                        </div>
+                        <p class="contact-lookup">Looking for an existing booking? <a href="reservation-test/lookup.html">Find a reservation &rarr;</a></p>
+                    </div>
+                    <form id="contactForm" class="sheet">
+                        <span class="eyebrow">A little note to the lodge</span>
 
                 <div class="contact-field">
                     <label for="contactName">Name</label>
@@ -142,7 +115,7 @@
 
                 <button type="submit"
                         class="btn btn-primary">
-                    Send Message
+                    Send Message &rarr;
                 </button>
 
                 <p id="contactStatus"
@@ -150,52 +123,52 @@
                    aria-live="polite"></p>
 
             </form>
+                </div>
+            </section>
+            <div class="journal-paper-tear torn-edge" aria-hidden="true"></div>
+            <section class="journal-invitation">
+                <img src="images/icons/compass.svg" alt="" width="42" height="42">
+                <h2>Your island adventure awaits.</h2>
+                <a href="reservation-test/reservation.html" class="btn btn-primary">Book Your Stay &rarr;</a>
+            </section>
+        </main>
+        <div class="torn-edge journal-footer-tear" aria-hidden="true"></div>
+        <footer class="site-footer">
+        <div class="content-container footer-container">
+            <div class="footer-brand">
+                <h2>Moffat Bay Lodge</h2>
+                <p>
+                    Your peaceful escape on Joviedsa Island,
+                    Washington.
+                </p>
+            </div>
 
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#accommodations">Accommodations</a></li>
+                    <li><a href="index.html#adventures">Island Adventures</a></li>
+                    <li><a href="reservation-test/my-reservations.html">My Reservations</a></li>
+                    <li><a href="reservation-test/lookup.html">Find a Reservation</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <p>Joviedsa Island, Washington</p>
+                <p>
+                    <a href="about.html#contact">Contact Us &rarr;</a>
+                </p>
+            </div>
         </div>
-    </section>
 
-</main>
-
-<!--Footer for the site -->
-<footer class="site-footer">
-    <div class="content-container footer-container">
-
-        <div class="footer-brand">
-            <h2>Moffat Bay Lodge</h2>
-            <p>
-                Your island getaway in the
-                beautiful San Juan Islands.
-            </p>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Moffat Bay Lodge. All rights reserved.</p>
         </div>
-
-        <div class="footer-nav">
-            <h3>Explore</h3>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="reservation-test/reservation.html">
-                    Reservations
-                </a></li>
-            </ul>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Visit Us</h3>
-            <p>Joviedsa Island, Washington</p>
-            <p>San Juan Islands</p>
-        </div>
-
+    </footer>
     </div>
-
-    <div class="footer-bottom">
-        <p>&copy; 2026 Moffat Bay Lodge</p>
-    </div>
-</footer>
-
-<!-- JavaScript -->
-<script src="js/shared.js"></script>
-<script src="js/contact.js"></script>
+    <script defer src="js/contact.js"></script>
 </body>
 </html>
-
