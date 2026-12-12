@@ -11,198 +11,137 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com"
           crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
           rel="stylesheet">
 
     <!-- Website stylesheets -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking-shared.css">
     <link rel="stylesheet" href="css/attractions.css">
+    <script defer src="js/nav-session.js"></script>
 </head>
 
-<body>
+<body class="attractions-page">
+<div class="site-shell">
 <!-- Website Header -->
 <header class="site-header">
-    <div class="header-container">
-
-        <a href="index.html" class="site-logo">
-            <span class="logo-main">Moffat Bay</span>
-            <span class="logo-sub">LODGE</span>
-        </a>
-
-        <button id="menuToggle"
-                class="menu-toggle"
-                aria-label="Toggle navigation"
-                aria-expanded="false"
-                aria-controls="mainNav">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav id="mainNav" class="main-nav">
-            <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
-            <a href="attractions.html" class="active"
-               aria-current="page">Attractions</a>
-            <a href="lookup.html">Reservation Lookup</a>
-            <a href="login.html">Login</a>
-        </nav>
-
-        <a href="reservation-test/reservation.html"
-           class="btn btn-primary">Book Your Stay</a>
-
-    </div>
-</header>
+            <div class="header-container">
+                <a href="index.html" class="site-logo" aria-label="Moffat Bay Lodge home">
+                    <span class="logo-main">MOFFAT BAY</span>
+                    <span class="logo-sub">LODGE</span>
+                </a>
+                <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="attractions.html" class="active" aria-current="page">Attractions</a>
+                    <a href="login.html" id="loginLink">Login</a>
+                </nav>
+                <a href="reservation-test/reservation.html" class="btn btn-primary header-book-link">Book Your Stay &rarr;</a>
+            </div>
+        </header>
 <!-- Main Attractions Content -->
 <main class="attractions-main">
 
     <!-- Hero Section -->
-    <section class="attractions-hero">
-        <div class="hero-content">
+    <section class="booking-hero">
+        <div class="booking-hero-content content-container">
+            <span class="section-eyebrow">Your island field guide</span>
             <h1>Explore Moffat Bay</h1>
             <p>Your next island adventure starts here.</p>
         </div>
+        <div class="booking-hero-tear torn-edge" aria-hidden="true"></div>
     </section>
 
-    <!-- Attraction Navigation -->
-    <section class="attraction-navigation">
-        <a href="#plan-adventure">Plan Your Adventure</a>
-        <a href="#things-to-do">Things to Do</a>
-        <a href="#must-see">Must-See Sights</a>
-    </section>
-<!-- Introduction Section -->
-<section id="plan-adventure" class="attractions-intro">
-    <div class="content-container">
-
-        <span class="section-eyebrow">
-            Discover the Island
-        </span>
-
-        <h2>Ready for Your Next Adventure?</h2>
-
-        <div class="section-divider"></div>
-
-        <p>
-            Moffat Bay Lodge is the perfect destination
-            for visitors looking to relax, explore,
-            and enjoy the beauty of Joviedsa Island.
-        </p>
-
-        <p>
-            Whether you enjoy fishing, kayaking, whale
-            watching, or exploring the local area,
-            there is something for everyone to enjoy.
-            Come experience everything our beautiful
-            island has to offer.
-        </p>
-
-    </div>
-</section>
-<!-- Things to Do Section -->
-<section id="things-to-do" class="attractions-section">
-    <div class="content-container">
-
-        <span class="section-eyebrow">
-            Explore the Outdoors
-        </span>
-
-        <h2>Things to Do</h2>
-
-        <div class="section-divider"></div>
-
-        <p>
-            Discover exciting activities to enjoy
-            during your stay at Moffat Bay Lodge.
-        </p>
-
-        <!-- Attractions loaded from the backend -->
-        <div id="attractionsList" class="attractions-grid">
+    <!-- Introduction -->
+    <section id="plan-adventure" class="attractions-intro">
+        <div class="content-container">
+            <span class="section-eyebrow">Discover the Island</span>
+            <h2>Ready for Your Next Adventure?</h2>
+            <div class="section-divider"></div>
+            <p>Moffat Bay Lodge is the perfect destination for visitors looking to relax, explore, and enjoy the beauty of Joviedsa Island.</p>
+            <p>Whether you enjoy fishing, kayaking, whale watching, or exploring the local area, there is something for everyone to enjoy. Come experience everything our beautiful island has to offer.</p>
         </div>
+    </section>
 
-        <p id="attractionsStatus" role="status">
-            Loading attractions...
-        </p>
-
+    <!-- Shared illustrated forest divider -->
+    <div class="torn-edge accommodations-torn-edge attraction-trees" aria-hidden="true">
+        <div class="accommodations-forest"></div>
     </div>
-</section>
-<!-- Must-See Sights Section -->
-<section id="must-see" class="must-see-section">
-    <div class="content-container">
 
-        <span class="section-eyebrow">
-            Discover Something Beautiful
-        </span>
+    <section id="things-to-do" class="attractions-section">
+        <div class="content-container">
+            <span class="section-eyebrow">Explore the Outdoors</span>
+            <h2>Things to Do</h2>
+            <div class="section-divider"></div>
+            <p>Discover exciting activities to enjoy during your stay at Moffat Bay Lodge.</p>
+            <div id="attractionsList" class="attractions-grid"></div>
+            <p id="attractionsStatus" role="status">Loading attractions...</p>
+        </div>
+    </section>
 
-        <h2>Must-See Sights</h2>
-
-        <div class="section-divider"></div>
-
-        <img src="images/lodge-aerial.jpg"
-             alt="Aerial view of Moffat Bay Lodge"
-             class="sights-image"
-             loading="lazy">
-
-        <h3>Explore Joviedsa Island</h3>
-
-        <p>
-            Take time to explore the local area,
-            enjoy the beautiful waterfront, and
-            experience the natural scenery of the
-            Pacific Northwest.
-        </p>
-
-        <p>
-            From peaceful sunsets to breathtaking
-            views, there are plenty of opportunities
-            to create unforgettable memories.
-        </p>
-
-        <a href="reservation-test/reservation.html"
-           class="btn btn-primary">
-            Book Your Adventure
-        </a>
-
-    </div>
-</section>
+    <div class="torn-edge attraction-paper" aria-hidden="true"></div>
+    <section id="must-see" class="must-see-section">
+        <div class="content-container sights-layout">
+            <figure class="sights-photo">
+                <img src="images/lodge-aerial.jpg" alt="Aerial view of Moffat Bay Lodge" class="sights-image" loading="lazy">
+            </figure>
+            <div class="sights-copy">
+                <span class="section-eyebrow">Discover Something Beautiful</span>
+                <h2>Must-See Sights</h2>
+                <div class="section-divider"></div>
+                <h3>Explore Joviedsa Island</h3>
+                <p>Take time to explore the local area, enjoy the beautiful waterfront, and experience the natural scenery of the Pacific Northwest.</p>
+                <p>From peaceful sunsets to breathtaking views, there are plenty of opportunities to create unforgettable memories.</p>
+                <a href="reservation-test/reservation.html" class="btn btn-primary">Book Your Adventure &rarr;</a>
+            </div>
+        </div>
+    </section>
 </main>
+<div class="torn-edge attraction-forest" aria-hidden="true"></div>
 <!-- Website Footer -->
 <footer class="site-footer">
-    <div class="content-container footer-container">
+        <div class="content-container footer-container">
+            <div class="footer-brand">
+                <h2>Moffat Bay Lodge</h2>
+                <p>
+                    Your peaceful escape on Joviedsa Island,
+                    Washington.
+                </p>
+            </div>
 
-        <div class="footer-brand">
-            <h2>Moffat Bay Lodge</h2>
-            <p>
-                Your island getaway in the
-                beautiful San Juan Islands.
-            </p>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#accommodations">Accommodations</a></li>
+                    <li><a href="attractions.html">Island Adventures</a></li>
+                    <li><a href="reservation-test/my-reservations.html">My Reservations</a></li>
+                    <li><a href="reservation-test/lookup.html">Find a Reservation</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <p>Joviedsa Island, Washington</p>
+                <p>
+                    <a href="about.html#contact">Contact Us &rarr;</a>
+                </p>
+            </div>
         </div>
 
-        <div class="footer-nav">
-            <h3>Explore</h3>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="reservation-test/reservation.html">
-                    Reservations
-                </a></li>
-            </ul>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Moffat Bay Lodge. All rights reserved.</p>
         </div>
-
-        <div class="footer-contact">
-            <h3>Visit Us</h3>
-            <p>Joviedsa Island, Washington</p>
-            <p>San Juan Islands</p>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>&copy; 2026 Moffat Bay Lodge</p>
-    </div>
-</footer>
+    </footer>
 
 <!-- JavaScript -->
+</div>
 <script src="js/shared.js"></script>
 <script src="js/attractions.js"></script>
 </body>
