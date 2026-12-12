@@ -32,8 +32,8 @@ async function loadAttractions() {
             card.className = "attraction-card";
 
             const fallbackImages = {
-                "fishing": "images/adventure-fishing.webp",
-                "zip-lining": "images/adventure-ziplining.webp"
+                "fishing": "images/adventure-fishing.png",
+                "zip-lining": "images/adventure-ziplining.png"
             };
             const imagePath = attraction.image || fallbackImages[attraction.name.toLowerCase()];
             if (imagePath) {
