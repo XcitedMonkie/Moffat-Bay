@@ -31,9 +31,14 @@ async function loadAttractions() {
             const card = document.createElement("article");
             card.className = "attraction-card";
 
-            if (attraction.image) {
+            const fallbackImages = {
+                "fishing": "images/adventure-fishing.webp",
+                "zip-lining": "images/adventure-ziplining.webp"
+            };
+            const imagePath = attraction.image || fallbackImages[attraction.name.toLowerCase()];
+            if (imagePath) {
                 const image = document.createElement("img");
-                image.src = attraction.image;
+                image.src = imagePath;
                 image.alt = attraction.name;
                 card.appendChild(image);
             }
