@@ -1,226 +1,261 @@
-/* Attractions Page Styling */
 
-.attractions-main {
-    font-family: 'DM Sans', sans-serif;
+/* Attractions: field journal layout, scoped to this page. */
+
+/* ========================================
+   Hero Section
+   ======================================== */
+
+.attractions-page .booking-hero-content {
+    text-align: left;
+    padding: 49px 0 110px;
 }
 
-/* Hero Section */
-.attractions-hero {
-    background-image: linear-gradient(
-        rgba(0, 0, 0, 0.35),
-        rgba(0, 0, 0, 0.35)
-    ), url('../images/lodge-hero.jpg');
-
-    background-size: cover;
-    background-position: center;
-    min-height: 450px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: white;
-    padding: 30px;
+.attractions-page .booking-hero-tear {
+    height: 100px;
 }
 
-.attractions-hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 3.5rem;
-    color: white;
-    margin-bottom: 15px;
+.attractions-main h2 {
+    font-size: clamp(29px, 3.6vw, 42px);
+    line-height: 1.2;
 }
 
-.attractions-hero p {
-    font-size: 1.2rem;
-    color: white;
-}
 
-/* Attraction Navigation Buttons */
-
-.attraction-navigation {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 30px 20px;
-    background-color: #f5f2eb;
-}
-
-.attraction-navigation a {
-    background-color: #2f4f3e;
-    color: white;
-    padding: 15px 30px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: 600;
-    text-align: center;
-    transition: background-color 0.3s ease;
-}
-
-.attraction-navigation a:hover {
-    background-color: #496b55;
-}
-/* Introduction Section */
+/* ========================================
+   Introduction Section
+   ======================================== */
 
 .attractions-intro {
-    padding: 60px 20px;
-    background-color: #ffffff;
     text-align: center;
-}
-
-.attractions-intro h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
-    color: #2f4f3e;
-    margin-bottom: 20px;
+    padding: 46px 0 95px;
 }
 
 .attractions-intro p {
-    max-width: 800px;
-    margin: 15px auto;
-    font-size: 1.1rem;
-    line-height: 1.8;
-    color: #444444;
+    max-width: 640px;
+    margin: 12px auto 0;
+    color: var(--text-muted);
 }
 
-/* Things to Do Section */
+.attractions-intro .section-divider,
+.attractions-section .section-divider {
+    margin-inline: auto;
+}
+
+
+/* ========================================
+   Section Dividers
+   ======================================== */
+
+.attraction-trees {
+    height: 100px;
+    background-color: var(--parchment);
+}
+
+.attraction-forest {
+    height: 100px;
+    background: var(--parchment) url('../images/forest-tear.svg')
+        center / 100% 100% no-repeat;
+}
+
+.attraction-paper {
+    height: 100px;
+    background: var(--forest) url('../images/paper-tear.svg')
+        center / 100% 100% no-repeat;
+}
+
+
+/* ========================================
+   Things to Do Section
+   ======================================== */
 
 .attractions-section {
-    padding: 60px 20px;
-    background-color: #f5f2eb;
+    background: var(--forest);
+    color: var(--cream);
     text-align: center;
+    padding: 48px 0 65px;
 }
 
 .attractions-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
-    color: #2f4f3e;
-    margin-bottom: 20px;
+    color: var(--cream);
 }
 
-/* Attractions Grid */
+.attractions-section .section-eyebrow {
+    color: var(--text-gold);
+}
 
 .attractions-grid {
     display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(250px, 1fr)
-    );
-    gap: 25px;
-    margin-top: 35px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 28px;
+    max-width: 920px;
+    margin: 42px auto 0;
+    align-items: stretch;
 }
 
-/* Individual Attraction Cards */
+
+/* ========================================
+   Polaroid Cards
+   ======================================== */
+
+.attraction-card,
+.sights-photo {
+    position: relative;
+    background: var(--cream);
+    color: var(--forest);
+    padding: 9px 9px 14px;
+    box-shadow: var(--shadow-photo);
+}
 
 .attraction-card {
-    background-color: white;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease;
+    transform: rotate(-1.5deg);
+    min-width: 0;
 }
 
-.attraction-card:hover {
-    transform: translateY(-5px);
+.attraction-card:nth-child(2n) {
+    transform: rotate(1.4deg);
 }
 
-.attraction-card img {
+.attraction-card:nth-child(3n) {
+    transform: rotate(-.7deg);
+}
+
+
+/* Decorative tape */
+
+.attraction-card::before,
+.sights-photo::before {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    width: 78px;
+    height: 22px;
+    background: rgba(220, 202, 169, .82);
+    top: -11px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+}
+
+.attraction-card:nth-child(even)::before {
+    transform: translateX(-50%) rotate(5deg);
+}
+
+
+/* Card images and text */
+
+.attraction-card img,
+.attraction-card .activity-art {
+    display: block;
     width: 100%;
-    height: 220px;
+    aspect-ratio: 5/4;
     object-fit: cover;
 }
 
 .attraction-card h3 {
-    font-family: 'Playfair Display', serif;
-    color: #2f4f3e;
-    font-size: 1.5rem;
-    margin: 20px 15px 10px;
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    line-height: 1.15;
+    color: var(--forest);
+    text-align: center;
+    margin: 10px 0 4px;
 }
 
 .attraction-card p {
-    color: #444444;
-    line-height: 1.6;
-    padding: 0 20px 25px;
-}
-
-/* Must-See Sights Section */
-
-.must-see-section {
-    padding: 60px 20px;
-    background-color: white;
+    padding: 0 8px;
     text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 6px 0 0;
 }
 
-.must-see-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 2.5rem;
-    color: #2f4f3e;
-    margin-bottom: 20px;
-}
 
-.sights-image {
-    width: 100%;
-    max-width: 900px;
-    height: 400px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin: 25px auto;
-}
+/* Attraction loading status */
 
-.must-see-section h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.8rem;
-    color: #2f4f3e;
-    margin-bottom: 15px;
-}
-
-.must-see-section p {
-    max-width: 800px;
-    margin: 15px auto;
-    line-height: 1.8;
-    color: #444444;
-}
-
-.must-see-section .btn {
-    display: inline-block;
+#attractionsStatus:not(:empty) {
     margin-top: 20px;
 }
 
-/* Mobile-Friendly Design */
 
-@media (max-width: 768px) {
+/* ========================================
+   Must-See Sights Section
+   ======================================== */
 
-    .attractions-hero {
-        min-height: 300px;
+.must-see-section {
+    padding: 56px 0 70px;
+}
+
+.sights-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 56px;
+}
+
+.sights-layout > * {
+    min-width: 0;
+}
+
+.sights-photo {
+    margin: 0;
+    padding: 9px;
+    transform: rotate(-2deg);
+}
+
+.sights-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+
+.sights-copy h3 {
+    font-size: clamp(20px, 2.2vw, 25px);
+    margin: 0 0 14px;
+    color: var(--forest);
+}
+
+.sights-copy p {
+    color: var(--text-muted);
+    margin-bottom: 18px;
+}
+
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+/* Tablet and smaller screens */
+
+@media (max-width: 760px) {
+    .attractions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 18px;
     }
 
-    .attractions-hero h1 {
-        font-size: 2.2rem;
+    .sights-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
     }
 
-    .attractions-hero p {
-        font-size: 1rem;
+    .sights-photo {
+        max-width: 540px;
+        margin-inline: auto;
     }
 
-    .attraction-navigation {
-        flex-direction: column;
-        align-items: center;
+    .attractions-page .booking-hero-content {
+        padding-bottom: 85px;
     }
 
-    .attraction-navigation a {
-        width: 100%;
-        max-width: 300px;
+    .attraction-paper,
+    .attraction-forest {
+        height: 66px;
     }
+}
 
-    .attractions-intro h2,
-    .attractions-section h2,
-    .must-see-section h2 {
-        font-size: 2rem;
-    }
 
+/* Mobile screens */
+
+@media (max-width: 480px) {
     .attractions-grid {
         grid-template-columns: 1fr;
-    }
-
-    .sights-image {
-        height: 250px;
+        max-width: 310px;
     }
 }
